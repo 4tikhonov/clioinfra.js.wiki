@@ -18,13 +18,13 @@ http://data.sandbox.socialhistoryservices.org/api/geofilter?after=1900&before=20
 
 Returns available countries from 1900 untill 2013 for indicator with ID 14002 in the modern classification
 
-Indicators
+### Indicators
 
 http://data.socialhistory.org/api/indicators
 
 Returns list of all indicators with topics
 
-Datasets
+### Datasets
 
 https://data.socialhistory.org/api/datasets?handle={handle}
 
@@ -34,7 +34,7 @@ Examples:
 
 https://data.socialhistory.org/api/datasets?handle=Panel[%27hdl:10622/0PCZX5%27]
 
-Data download
+### Data download
 
 http://data.socialhistory.org/api/download?&pid={handle}&type[0]={classification}
 
@@ -42,7 +42,7 @@ Example:
 
 http://data.socialhistory.org/api/download?&pid=hdl:10622/SO62N5&type[0]=modern
 
-Table data
+### Table data
 
 http://data.sandbox.socialhistoryservices.org/api/tabledata?handle={handle}&ctrlist={ctrlist}
 
@@ -52,7 +52,7 @@ Example:
 
 http://data.sandbox.socialhistoryservices.org/api/tabledata?handle=hdl:10622/SO62N5&ctrlist=2,5,8,9,1512,726,1523
 
-Data API
+### Data API
 
 http://data.sandbox.socialhistoryservices.org/api/dataapi?handle={handle}&year={year}
 
@@ -62,7 +62,7 @@ Example:
 
 http://data.sandbox.socialhistoryservices.org/api/dataapi?handle=hdl:10622/DTVESW&year=2000
 
-Dataverse API
+### Dataverse API
 
 http://data.sandbox.socialhistoryservices.org/api/dataverse?q={q}
 
@@ -72,7 +72,7 @@ Example:
 
 http://data.sandbox.socialhistoryservices.org/api/dataverse?q=gdp
 
-Dataset API
+### Dataset API
 
 http://data.sandbox.socialhistoryservices.org/api/datasets?handle={handle}
 
@@ -82,7 +82,7 @@ Example:
 
 http://data.sandbox.socialhistoryservices.org/api/datasets?handle=Panel[%27hdl:10622/0PCZX5%27]
 
-Collabs API
+### Collabs API
 
 http://data.socialhistory.org/api/collabs?project={projectname}
 
@@ -92,7 +92,7 @@ Example:
 
 http://data.socialhistory.org/api/collabs?project=laborrelations
 
-Search API
+### Search API
 
 http://dpe.sandbox.socialhistoryservices.org/api/search?q={q}
 
