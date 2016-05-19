@@ -22,16 +22,11 @@ getrange |	yes |	shows range for legends in chart	 | |
 colors	| greyscale or colorful (default) | colors selection for charts and maps	|
 colormap |	 selection of colormap	 | |
 logscale | log2, log10 | 	logarithmic scales selection for charts and maps	 |
-year	numeric	specific year selection	 
-format	excel	download datasets in specific format	 
-face	handle	dataset selection from the list of datasets to be selected as default for charts and maps	 
-action	
-
-showyears
-
-showvalues (default)
-	parameter to switch data visualization in treemaps	 
-project	characters	project name for project pages, for example, laborconflics	 
+year |	numeric	specific year selection	 | |
+format |	excel |	download datasets in specific format	 | |
+face |	handle | dataset selection from the list of datasets to be selected as default for charts and maps | 	 
+action	| showyears, showvalues (default) |	parameter to switch data visualization in treemaps |	 
+project |	characters |	project name for project pages, for example, laborconflics	 |
 
 ## Available Methods
 
