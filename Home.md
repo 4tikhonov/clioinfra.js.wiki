@@ -17,28 +17,11 @@ name |	 	list of countries	 | | |
 action |	geocoder |	starting geocoding of countries list in specified classification	 | |
 categoriesMax	| numeric |	maximum amount of categories to split data in datasets |	catmax
 q |	character |	search query to find countries on specific keywords |	query
-handle	| character and numeric	| handle.net of specific dataset, for example, hdl:10622/OWCFWP. Panel data can be requested with parameters like Panel['hdl:10622/QBACC4'] |
-
-
-	
-
-pid
-
-dataset
-getrange	yes	shows range for legends in chart	 
-colors	
-
-greyscale
-
-colorful (default)
-	colors selection for charts and maps	 
-colormap	 	selection of colormap	 
-logscale	
-
-log2
-
-log10
-	logarithmic scales selection for charts and maps	 
+handle	| character and numeric	| handle.net of specific dataset, for example, hdl:10622/OWCFWP. Panel data can be requested with parameters like Panel['hdl:10622/QBACC4'] | pid, dataset 
+getrange |	yes |	shows range for legends in chart	 | |
+colors	| greyscale or colorful (default) | colors selection for charts and maps	|
+colormap |	 selection of colormap	 | |
+logscale | log2, log10 | 	logarithmic scales selection for charts and maps	 |
 year	numeric	specific year selection	 
 format	excel	download datasets in specific format	 
 face	handle	dataset selection from the list of datasets to be selected as default for charts and maps	 
